@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Return Point - Escritura Personal</title>
+  <link href="css/estilos.css" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="header">
+    <video autoplay muted loop playsinline class="header-video">
+      <source src="backvideo.mp4" type="video/mp4">
+    </video>
+
+    <div id="logo-grande">
+      <img src="imagenes/logoRP.png" alt="Logo de Return Point">
+    </div>
+
+    <nav class="navbar">
+      <div class="logo-navbar">
+        <img src="imagenes/logoRP.png" alt="Logo pequeño">
+      </div>
+
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+
+      <ul class="menu" id="menu">
+        <li class="menu-item"><a href="index.html">Inicio</a></li>
+        <li class="menu-item"><a href="ensayos.html">Ensayos</a></li>
+        <li class="menu-item"><a href="escriturapersonal.html">Escritura personal</a></li>
+        <li class="menu-item"><a href="miperfil.html">Mi perfil</a></li>
+        <li class="menu-item"><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2 class="returnpoint">
+        <span class="bold">Escritura personal.</span> Invertir en vos, es la mejor inversión que podés hacer ahora.
+      </h2>
+    
+<div id="editor" contenteditable="true" data-placeholder="Escribe algo..."></div>
+
+<!-- Botón de configuración dentro del editor -->
+<div class="settings-btn" id="settings">
+  ⚙️
+</div>
+
+
+<!-- Barra de herramientas oculta -->
+<div class="toolbar" id="toolbar">
+  <button onclick="format('bold')"><b>B</b></button>
+  <button onclick="format('italic')"><i>I</i></button>
+  <button onclick="format('underline')"><u>U</u></button>
+  <button onclick="highlight()">🖍️</button>
+  <input type="color" id="colorPicker" onchange="setColor(this.value)" title="Color de texto">
+  <select id="fontSize" onchange="setFontSize(this.value)">
+    <option value="3">Tamaño</option>
+    <option value="2">Pequeño</option>
+    <option value="3">Normal</option>
+    <option value="4">Grande</option>
+    <option value="5">Muy grande</option>
+  </select>
+  <button id="nightMode">🌙</button>
+  <button id="saveBtn">💾 Guardar</button>
+</div>
+</div>
+
+  <!-- Carrusel "Me interesa" -->
+  <section class="titulos">
+    <h2 class="titulos">Mis escritos</h2>
+    <p class="subtexto">Revisa tus ultimas notas</p>
+  
+    <div class="carousel">
+      <a href="ensayos/elcerebroybiohacking.html" class="carta1">
+        <img src="imagenes/10.png" alt="Ensayo sobre el presente">
+        <h4>El presente es infinito</h4>
+        <h5>Salir de tu cabeza y entrar en lo único que existe</h5>
+        <p class="link">Leer ensayo</p>
+      </a>
+      <a href="ensayos/elcerebroybiohacking.html" class="carta2">
+        <img src="imagenes/10.png" alt="Ensayo sobre el presente">
+        <h4>El presente es infinito</h4>
+        <h5>Salir de tu cabeza y entrar en lo único que existe</h5>
+        <p class="link">Leer ensayo</p>
+      </a>
+      <a href="ensayos/elcerebroybiohacking.html" class="carta3">
+        <img src="imagenes/10.png" alt="Ensayo sobre el presente">
+        <h4>El presente es infinito</h4>
+        <h5>Salir de tu cabeza y entrar en lo único que existe</h5>
+        <p class="link">Leer ensayo</p>
+      </a>
+      <a href="ensayos/elcerebroybiohacking.html" class="carta4">
+        <img src="imagenes/10.png" alt="Ensayo sobre el presente">
+        <h4>El presente es infinito</h4>
+        <h5>Salir de tu cabeza y entrar en lo único que existe</h5>
+        <p class="link">Leer ensayo</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <div id="modalText"></div>
+    </div>
+  </div>
+  <footer>
+    <div class="footerbox">
+      <a href="terminosycondiciones.html">Términos y condiciones</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="politicasdeprivacidad.html">Políticas de privacidad</a>
+    </div>
+    <p>©2025 Return Point. Todos los derechos reservados.</p>
+  </footer>
+  <!-- Scripts -->
+  <script src="js/menu.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/escritura.js"></script>
+
+  <!-- Script del botón de configuración -->
+  <script>
+    const settingsBtn = document.getElementById('settings');
+    const toolbar = document.getElementById('toolbar');
+
+    settingsBtn.addEventListener('click', () => {
+      settingsBtn.classList.toggle('active');
+      toolbar.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
+
+</body>
+</html>
